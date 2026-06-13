@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:ANTHROPIC_API_KEY)",
+      "PowerShell(winget install UB-Mannheim.TesseractOCR 2>&1)",
+      "Read(//c/Program Files/Tesseract-OCR/**)",
+      "PowerShell(21..25 | ForEach-Object { New-Item -ItemType Directory -Force \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\tmp_$\\($_\\)회\" | Out-Null }; Write-Output \"done\")",
+      "PowerShell($base = \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\tmp_21회\"; \"q20\",\"q21\",\"q22\",\"q23\",\"q24\" | ForEach-Object { Copy-Item \"$base\\\\${_}_raw.txt\" \"$base\\\\${_}_restored.txt\" }; Write-Output \"done\")",
+      "PowerShell($b = \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\tmp_22회\"; \"q20\",\"q21\",\"q22\",\"q23\",\"q24\" | ForEach-Object { Copy-Item \"$b\\\\${_}_raw.txt\" \"$b\\\\${_}_restored.txt\" }; Write-Output \"done\")",
+      "PowerShell($b = \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\tmp_23회\"; \"q20\",\"q21\",\"q22\",\"q23\",\"q24\" | ForEach-Object { Copy-Item \"$b\\\\${_}_raw.txt\" \"$b\\\\${_}_restored.txt\" }; Write-Output \"done\")",
+      "PowerShell($b24 = \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\tmp_24회\"; $b25 = \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\tmp_25회\"; \"q20\",\"q21\",\"q22\",\"q23\",\"q24\" | ForEach-Object { Copy-Item \"$b24\\\\${_}_raw.txt\" \"$b24\\\\${_}_restored.txt\"; Copy-Item \"$b25\\\\${_}_raw.txt\" \"$b25\\\\${_}_restored.txt\" }; Write-Output \"done\")",
+      "PowerShell(python -c \"import pymupdf; print\\('pymupdf ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import pdfplumber; print\\('pdfplumber ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import pypdf; print\\('pypdf ok'\\)\" 2>&1)",
+      "PowerShell(\\(Get-Item \"c:\\\\Users\\\\jinta\\\\OneDrive\\\\바탕 화면\\\\더퍼스트\\\\000. the_first_project_revision\\\\01. passage_extractor\\\\01. 본문\\\\해커스 수능 독해 불변의 패턴 실전편.pdf\"\\).Length / 1MB)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\jinta\\OneDrive\\���� ȭ��\\���۽�Ʈ\\000. the_first_project_revision\\01. ����"
+    ]
+  }
+}
